@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm John 👋</h1>
+<h1 align="center">Hi, I'm Praise👋</h1>
 <h3 align="center">AI Automation Engineer | Full-Stack Web Developer</h3>
 
 <p align="center">
