@@ -118,7 +118,7 @@ A DroidScript plugin with a demo repo that shows what you can build with it, plu
 [More plugins on DroidStore](https://droidstore.org/user/01k34vqb5hwr3xvf238yp53e5t)
 
 ### Design Audit Bot
-Telegram bot that reviews design work against a client's brand guidelines. It sends the design to the Gemini API with the brand rules and returns structured feedback. Built for an agency workflow.
+Telegram and WhatsApp bot that reviews design work against a client's brand guidelines. It sends the design to the Gemini API with the brand rules and returns structured feedback. Built for an agency workflow.
 `Telegram Bot API` `Gemini API` `Node.js`
 
 ### Cattle GPS Tracking with LSTM
